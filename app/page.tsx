@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import AboutSection from "./components/AboutSection";
-import AmenitiesSection from "./components/AmenitiesSection";
-import RoomsSection from "./components/RoomsSection";
-import TestimonialsSection from "./components/TestimonialsSection";
-import GallerySection from "./components/GallerySection";
-import Footer from "./components/Footer";
+import Link from "next/link";
+import AboutSection from "@/components/AboutSection";
+import AmenitiesSection from "@/components/AmenitiesSection";
+import RoomsSection from "@/components/RoomsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import GallerySection from "@/components/GallerySection";
+import Footer from "@/components/Footer";
 
 const slides = [
   { eyebrow: "CASA COOK EL GOUNA", title: "DESERT LUXE" },
@@ -33,9 +34,10 @@ export default function Home() {
         <nav className="nav">
           {/* Left links */}
           <div className="nav__left">
-            <a href="#" className="nav__link">
+            <Link href="/rooms" className="nav__link">
               OUR HOTELS <span className="chevron">&#8964;</span>
-            </a>
+            </Link>
+            <Link href="/rooms" className="nav__link">ROOMS</Link>
             <a href="#" className="nav__link">OFFERS</a>
           </div>
 
@@ -47,6 +49,7 @@ export default function Home() {
 
           {/* Right links */}
           <div className="nav__right">
+            <Link href="/rooms" className="nav__link">ROOMS &amp; SUITES</Link>
             <a href="#" className="nav__link">ABOUT US</a>
           </div>
         </nav>
@@ -55,7 +58,7 @@ export default function Home() {
         <div className="hero__content" key={active}>
           <p className="hero__eyebrow">{slides[active].eyebrow}</p>
           <h1 className="hero__title">{slides[active].title}</h1>
-          <a href="#" className="hero__cta">EXPLORE HOTEL</a>
+          <Link href="/rooms" className="hero__cta">EXPLORE HOTEL</Link>
         </div>
 
         {/* ── Slide Dots ── */}
