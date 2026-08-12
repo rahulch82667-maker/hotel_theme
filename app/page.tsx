@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import AboutSection from "@/components/AboutSection";
+import VideoSection from "@/components/VideoSection";
 import AmenitiesSection from "@/components/AmenitiesSection";
 import RoomsSection from "@/components/RoomsSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
@@ -37,8 +38,7 @@ export default function Home() {
             <Link href="/rooms" className="nav__link">
               OUR HOTELS <span className="chevron">&#8964;</span>
             </Link>
-            <Link href="/rooms" className="nav__link">ROOMS</Link>
-            <a href="#" className="nav__link">OFFERS</a>
+            <Link href="/offers" className="nav__link">OFFERS</Link>
           </div>
 
           {/* Center logo */}
@@ -50,7 +50,7 @@ export default function Home() {
           {/* Right links */}
           <div className="nav__right">
             <Link href="/rooms" className="nav__link">ROOMS &amp; SUITES</Link>
-            <a href="#" className="nav__link">ABOUT US</a>
+            <Link href="/about" className="nav__link">ABOUT US</Link>
           </div>
         </nav>
 
@@ -168,6 +168,9 @@ export default function Home() {
 
       {/* ── About Section ── */}
       <AboutSection />
+
+      {/* ── Cinematic Video Section ── */}
+      <VideoSection />
 
       {/* ── Amenities Section ── */}
       <AmenitiesSection />

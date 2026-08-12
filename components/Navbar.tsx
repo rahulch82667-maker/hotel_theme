@@ -11,6 +11,9 @@ export default function Navbar() {
         <Link href="/rooms" className="nav__link">
           ROOMS
         </Link>
+        <Link href="/offers" className="nav__link">
+          OFFERS
+        </Link>
       </div>
 
       {/* Center logo */}
@@ -23,7 +26,7 @@ export default function Navbar() {
 
       {/* Right links */}
       <div className="nav__right">
-        <a href="#about" className="nav__link">ABOUT US</a>
+        <Link href="/about" className="nav__link">ABOUT US</Link>
       </div>
     </nav>
   );
